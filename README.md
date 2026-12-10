@@ -1,9 +1,12 @@
-### Hi, my name is Michał 👋
-I'm a passionate Java programmer, constantly looking for new challenges. I'm always happy to learn new technologies and develop myself as a coder.
+Hi, I'm Michał 👋
 
-- 🔭 I’m currently working on my project ActualApp. Application is almost ready, all main functions are implemented, but I'm still improving it to be 100% satisfied with the result!
-- 🌱 Two main technologies that I learn right now are Spring and React
-- 💬 Ask me about my projects or anything you want to know ☺️
+I'm a Java developer interested in building practical applications and continuously improving my programming skills. I enjoy working on projects that solve real problems, exploring new technologies and expanding my knowledge of software development.
+
+🔭 Currently working on a Spotify Playlist Importer – a JavaFX desktop application that imports playlists from CSV and M3U8 files into Spotify using the Spotify Web API.
+
+💻 Interested in backend development, desktop applications and software engineering.
+
+💬 Feel free to explore my repositories and check out my projects!
 
 
 <!--
